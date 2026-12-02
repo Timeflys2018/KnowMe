@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.10",
+  "latestVersion": "0.22.11",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.10-update",
+      "id": "v0.22.11-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.10 已发布",
-      "body": "修复：在对话里「回退」一条发送失败（报错）的消息后，重新发送同一条消息时，旧的「任务失败」报错卡片会重新冒出来的问题——现在回退后该报错卡片不再复现。",
+      "title": "知我 KnowMe 0.22.11 已发布",
+      "body": "新增：飞书会话卡改为「会话 / 推送 / 助手」三个页签，手机上更清爽；新增菜单「推送」一键打开推送页，可在卡内设置私聊推送档位、订阅当前会话到新群，并对每个订阅群「进群」直达或「取消订阅」。已订阅群的会话不再向私聊重复推送（审批与提问仍发私聊）。未命名会话显示为「新会话 · 月-日 时:分」，操作成功会弹出提示。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.10"
+      "affectedBelow": "0.22.11"
     }
   ],
   "riskBlock": null
