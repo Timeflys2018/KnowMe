@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.13",
+  "latestVersion": "0.22.14",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.13-update",
+      "id": "v0.22.14-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.13 已发布",
-      "body": "飞书会话卡新增订阅控制：会话列表每一行都能直接建订阅群（没有 KnowMe 记录的会话也不用先切换），已订阅的行可以直接点「进群」；订阅成功后结果直接以新卡片送达，不用再切标签页看；每个订阅都显示这一轮实际会跑的模型，也能就地更换。",
+      "title": "知我 KnowMe 0.22.14 已发布",
+      "body": "修复飞书「推送」页打不开：订阅群多起来之后，卡片体积超过飞书上限，点「推送」会报 200673、卡片不刷新，订阅成功后的回执也退化成了纯文字。现在订阅行只显示当前模型，要改就点「改模型」就地切换；订阅很多时列表会说明其余的在桌面端查看。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.13"
+      "affectedBelow": "0.22.14"
     }
   ],
   "riskBlock": null
