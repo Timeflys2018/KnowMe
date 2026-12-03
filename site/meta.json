@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.12",
+  "latestVersion": "0.22.13",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.12-update",
+      "id": "v0.22.13-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.12 已发布",
-      "body": "修复三个影响日常使用的问题：关掉应用再打开，之前打开的标签页与目录树展开状态都会保留；侧栏不再卡在「正在打开…」；退出应用时不再残留占着后台的进程。",
+      "title": "知我 KnowMe 0.22.13 已发布",
+      "body": "飞书会话卡新增订阅控制：会话列表每一行都能直接建订阅群（没有 KnowMe 记录的会话也不用先切换），已订阅的行可以直接点「进群」；订阅成功后结果直接以新卡片送达，不用再切标签页看；每个订阅都显示这一轮实际会跑的模型，也能就地更换。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.12"
+      "affectedBelow": "0.22.13"
     }
   ],
   "riskBlock": null
