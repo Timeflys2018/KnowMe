@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.15",
+  "latestVersion": "0.22.16",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.15-update",
+      "id": "v0.22.16-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.15 已发布",
-      "body": "多窗消息的正文与输入框对齐到同一条居中列，窄格子里不再贴到边缘；切换会话时输入框里未发送的草稿各自保留，不会再被带到另一个会话；飞书里非主人也能用 /new、/status、/help，其余命令仍明确回「仅限主人」。",
+      "title": "知我 KnowMe 0.22.16 已发布",
+      "body": "会话面板在磁盘慢或会话很长时不再点一下就转圈几十秒：读取有了上限，超时按降级处理并在下次读取时自愈，一次卡住也不会再堵住同一会话后面的读；漏帧会如实告警，不再把缺口当连续。飞书里的长任务卡片不再定格在半句话上——状态行显示已经跑了多久，收尾时无论中途出过什么错，最终答案都会完整送到（必要时换一张新卡片来承载）。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.15"
+      "affectedBelow": "0.22.16"
     }
   ],
   "riskBlock": null
