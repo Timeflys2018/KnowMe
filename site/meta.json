@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.17",
+  "latestVersion": "0.22.18",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.17-update",
+      "id": "v0.22.18-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.17 已发布",
-      "body": "修复启动后顶部栏无法拖动窗口的问题：窗口拖拽改由应用自身驱动，打开即可拖动，不再需要进出全屏；标签页开满时顶部边缘仍可拖，双击顶部可缩放窗口。",
+      "title": "知我 KnowMe 0.22.18 已发布",
+      "body": "新建会话现在可以直接粘贴图片：选好 agent 就能把截图拖进来或粘贴，发送后图片随消息一起交给 agent。目录行改为下拉菜单，可直接选左栏筛选里在用过的目录，不用再手敲路径或开系统弹窗。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.17"
+      "affectedBelow": "0.22.18"
     }
   ],
   "riskBlock": null
