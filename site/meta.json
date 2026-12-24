@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.18",
+  "latestVersion": "0.22.19",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.18-update",
+      "id": "v0.22.19-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.18 已发布",
-      "body": "新建会话现在可以直接粘贴图片：选好 agent 就能把截图拖进来或粘贴，发送后图片随消息一起交给 agent。目录行改为下拉菜单，可直接选左栏筛选里在用过的目录，不用再手敲路径或开系统弹窗。",
+      "title": "知我 KnowMe 0.22.19 已发布",
+      "body": "飞书发来的文件与图片现在能完整走通：文字配文件一起发送不再丢文件，HTML、Markdown 等文本附件能直接读内容，Word、PPT 附件的路径也带上了原始扩展名；附件超过大小上限时会如实说明，不再笼统报「下载失败」。会话列表里，你自己在飞书发起的会话现在带一枚渠道来源徽标。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.18"
+      "affectedBelow": "0.22.19"
     }
   ],
   "riskBlock": null
