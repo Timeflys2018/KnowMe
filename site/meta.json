@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.19",
+  "latestVersion": "0.22.20",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.19-update",
+      "id": "v0.22.20-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.19 已发布",
-      "body": "飞书发来的文件与图片现在能完整走通：文字配文件一起发送不再丢文件，HTML、Markdown 等文本附件能直接读内容，Word、PPT 附件的路径也带上了原始扩展名；附件超过大小上限时会如实说明，不再笼统报「下载失败」。会话列表里，你自己在飞书发起的会话现在带一枚渠道来源徽标。",
+      "title": "知我 KnowMe 0.22.20 已发布",
+      "body": "飞书机器人新增「会话房间」：在「会话」卡点「＋ 新群会话」建一个只有你和机器人的群，在群里 @我 发第一句话即开始新会话，桌面端对该会话的每一轮也会同步到群里；待开始的新房间会列在「推送」页。另修复了主题色每日轮换跨天后不自动刷新、以及切换深浅色时配色未同步重算的问题。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.19"
+      "affectedBelow": "0.22.20"
     }
   ],
   "riskBlock": null
