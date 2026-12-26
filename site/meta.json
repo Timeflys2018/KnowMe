@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "0.22.20",
+  "latestVersion": "0.22.21",
   "proReleasedAt": "2027-07-07T00:00:00Z",
   "lifecycle": "active",
   "downloadUrl": "https://useknowme.com/#download",
   "releaseNotesUrl": "https://github.com/Timeflys2018/knowme/releases/latest",
   "announcements": [
     {
-      "id": "v0.22.20-update",
+      "id": "v0.22.21-update",
       "level": "info",
       "carrier": "banner",
-      "title": "知我 KnowMe 0.22.20 已发布",
-      "body": "飞书机器人新增「会话房间」：在「会话」卡点「＋ 新群会话」建一个只有你和机器人的群，在群里 @我 发第一句话即开始新会话，桌面端对该会话的每一轮也会同步到群里；待开始的新房间会列在「推送」页。另修复了主题色每日轮换跨天后不自动刷新、以及切换深浅色时配色未同步重算的问题。",
+      "title": "知我 KnowMe 0.22.21 已发布",
+      "body": "飞书会话房间更好用了：在「＋ 新群会话」建的群里直接发第一句话就能开始新会话（不必再 @机器人）；群里开始聊了之后，群名会自动改成会话标题，你在桌面端改标题群名也会跟着变；房间会话在桌面会话列表上重新带上「飞书」徽标。提示：群里不 @ 机器人发消息需要飞书应用开启 im:message.group_msg 权限（见设置指南）。",
       "cta": {
         "label": "前往下载",
         "url": "https://useknowme.com/#download"
       },
-      "affectedBelow": "0.22.20"
+      "affectedBelow": "0.22.21"
     }
   ],
   "riskBlock": null
